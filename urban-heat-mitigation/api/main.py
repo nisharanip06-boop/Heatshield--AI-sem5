@@ -23,6 +23,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://urban-heat-mitigation-mu.vercel.app",
+         "https://heatshield-ai-flax.vercel.app",
         "http://localhost:5173",                            # keep this so local dev still works
     ],                                                     
     allow_credentials=True,
